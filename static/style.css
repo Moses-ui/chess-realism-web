@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #eeeeee, #cccccc);
+    font-family: "Roboto";
+    font-style: normal;
+    font-optical-sizing: auto;
+    font-variation-settings: "wdth" 100;
+}
+
+h1 {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 0;
+    padding-top: 1rem;
+}
+
+.fen_input {
+    width: 100%;
+    padding: 0.25rem 0.5rem;
+    box-sizing: border-box;
+    font-family: "Roboto";
+    font-size: 1.1rem;
+}
+
+.board_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.svg_container {
+    width: 70vh;
+}
+
+.main_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.result_container {
+    /* float: left; */
+    width: 0;
+    font-size: 4rem;
+    font-weight: bold;
+}
